@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: The Brain, Body, and Behavior Dataset (BBBD): Raw BioSemi EEG Recordings during Educational Videos",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative"
+}
