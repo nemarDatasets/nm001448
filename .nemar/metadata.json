@@ -1,0 +1,97 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Madsen, Jens": {
+      "orcid": "0000-0001-8163-001X",
+      "affiliations": [
+        {
+          "name": "City College of New York",
+          "identifier": "https://ror.org/00wmhkr98",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Kuppa, Nikhil": {},
+    "Parra, Lucas": {
+      "orcid": "0000-0003-4667-816X",
+      "affiliations": [
+        {
+          "name": "City University of New York",
+          "identifier": "https://ror.org/00453a208",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24024314",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1101/2025.04.29.651259",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1073/pnas.2016980118",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001448",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001448",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "The Brain, Body, and Behavior Dataset (BBBD): Raw BioSemi EEG Recordings during Educational Videos",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "7.60 GB (1159 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This BIDS raw EEG dataset contains 1158 continuous BioSemi recordings (about 92 hours, 64 channels) from 149 participants who watched educational videos across five experiments. It is the raw-EEG subset of the Brain, Body, and Behavior Dataset (BBBD), which also holds eye-tracking and peripheral physiology data. Recordings include stimulus-synchronized video events, channel and electrode sidecars, merged participant metadata, and a brief quality-control summary.",
+  "methods_description": "Scalp EEG was recorded with a BioSemi system (64 channels, 128 Hz in the converted files) while participants viewed educational videos in six video-viewing tasks. Events are aligned to stimulus presentation. BDF headers were anonymized, and participant IDs are prefixed by experiment (sub-exp1s* to sub-exp5s*).",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "BioSemi"
+    },
+    {
+      "term": "educational videos"
+    },
+    {
+      "term": "video viewing"
+    },
+    {
+      "term": "naturalistic stimuli"
+    },
+    {
+      "term": "multimodal recordings"
+    }
+  ],
+  "source_hash": "3be2348cdde681b10bccc48f9744269b77dbb3777a256ffc27f285ed0a060f6f"
+}
