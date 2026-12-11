@@ -1,0 +1,150 @@
+participant_id	experiment	species	Sex	Age	Occupation	Tired	Hearing	Study_time	GPA	Caffeine	Occupation_field
+sub-exp2s01	experiment2	homo sapiens	Male	25	student	Awake	Yes	2	2.9	3	science
+sub-exp2s02	experiment2	homo sapiens	Female	20	Student	Tired	Yes	3	3.3	99	Student
+sub-exp2s03	experiment2	homo sapiens	Female	21	Student	Moderate	Yes	5	3.7	20	Psychology
+sub-exp2s05	experiment2	homo sapiens	Male	29	Consultant	Awake	Yes	3	3.1	24	IT
+sub-exp2s06	experiment2	homo sapiens	Male	29	Barista/Student	Awake	Yes	2	3.2	48	Psychology
+sub-exp2s07	experiment2	homo sapiens	Female	19	student	Awake	Yes	4	3.5	7	psychology
+sub-exp2s08	experiment2	homo sapiens	Male	30	Student	Awake	Yes	8	3.94	24	Engineering
+sub-exp2s09	experiment2	homo sapiens	Female	20	n/a	Moderate	Yes	6	3	n/a	n/a
+sub-exp2s12	experiment2	homo sapiens	Female	21	Mental Health Professional	Awake	Yes	9	n/a	n/a	Mental Health
+sub-exp2s13	experiment2	homo sapiens	Male	21	Student	Awake	Yes	2	3.5	24	n/a
+sub-exp2s14	experiment2	homo sapiens	Female	22	student	Moderate	Yes	2	1.8	24	psychology
+sub-exp2s15	experiment2	homo sapiens	Female	21	Sales associate	Tired	Yes	5	3.3	6	Sales
+sub-exp2s16	experiment2	homo sapiens	Female	19	student	Moderate	Yes	n/a	1.8	0	psychology
+sub-exp2s18	experiment2	homo sapiens	Female	23	student	Awake	Yes	4	2.1	12	psychology
+sub-exp2s19	experiment2	homo sapiens	Female	20	Student	Awake	Yes	3	3	48	University
+sub-exp2s20	experiment2	homo sapiens	Female	20	Student	Moderate	Yes	n/a	3.9	72	Student
+sub-exp2s21	experiment2	homo sapiens	Female	18	student	Moderate	Yes	4	n/a	24	student
+sub-exp2s22	experiment2	homo sapiens	Female	19	Student	Moderate	Yes	3	3.55	6	Student
+sub-exp2s23	experiment2	homo sapiens	Female	19	student	Tired	Yes	4	3.5	24	premed
+sub-exp2s24	experiment2	homo sapiens	Female	25	student	Moderate	Yes	2	2.8	24	psychology
+sub-exp2s25	experiment2	homo sapiens	Female	20	Nursery assistat teacher	Tired	Yes	6	3	24	psychology
+sub-exp2s27	experiment2	homo sapiens	Male	30	photographer	Very awake	Yes	5	3	72	photography
+sub-exp2s29	experiment2	homo sapiens	Male	50	porter	Very tired	Yes	0	n/a	2	porter
+sub-exp2s30	experiment2	homo sapiens	Female	46	Data Processor	Moderate	Yes	0	n/a	24	n/a
+sub-exp2s31	experiment2	homo sapiens	Male	33	Server	Awake	Yes	n/a	n/a	24	Food and Beverage
+sub-exp2s32	experiment2	homo sapiens	Male	25	Student	Awake	Yes	1	3.5	24	Engineering
+sub-exp2s33	experiment2	homo sapiens	Female	35	administration	Tired	Yes	2	3.29	24	Governement employee
+sub-exp2s34	experiment2	homo sapiens	Male	25	Student	Awake	Yes	3	3.7	1	Engineering
+sub-exp2s35	experiment2	homo sapiens	Female	39	Real Estate Agent	Moderate	Yes	0	n/a	6	Real estate
+sub-exp2s36	experiment2	homo sapiens	Female	23	cashier	Moderate	Yes	0	3.5	n/a	retail
+sub-exp3s01	experiment3	homo sapiens	Male	23	n/a	Awake	Yes	20	n/a	48	n/a
+sub-exp3s02	experiment3	homo sapiens	Female	18	student	Moderate	Yes	5	4	24	BME
+sub-exp3s03	experiment3	homo sapiens	Male	49	parlegaol	Awake	Yes	5	n/a	6	legal
+sub-exp3s04	experiment3	homo sapiens	Female	22	student	Awake	Yes	5	3.4	1.4	Biomedical Engineering
+sub-exp3s05	experiment3	homo sapiens	Female	31	server	Awake	Yes	0	n/a	2	science
+sub-exp3s06	experiment3	homo sapiens	Male	27	Construction	Awake	Yes	0	3.7	6	Construction
+sub-exp3s07	experiment3	homo sapiens	Male	18	n/a	Tired	Yes	7	n/a	36	n/a
+sub-exp3s09	experiment3	homo sapiens	Male	57	retired	Tired	Yes	0	n/a	6	heavy equipment operator
+sub-exp3s10	experiment3	homo sapiens	Female	28	student	Awake	Yes	2	3.9	18	biomedical engineering
+sub-exp3s11	experiment3	homo sapiens	Male	33	server	Awake	Yes	n/a	n/a	48	hospitality
+sub-exp3s12	experiment3	homo sapiens	Female	19	student	Very awake	Yes	3	3.894	n/a	BME
+sub-exp3s13	experiment3	homo sapiens	Female	24	student	Moderate	Yes	5	3.5	3	student
+sub-exp3s15	experiment3	homo sapiens	Female	23	student	Very awake	Yes	10	3	n/a	BME
+sub-exp3s16	experiment3	homo sapiens	Female	21	student	Moderate	Yes	n/a	4.92	10	psychology
+sub-exp3s17	experiment3	homo sapiens	Male	27	Inside Sales	Awake	Yes	4	4	72	Sales/Marketing
+sub-exp3s18	experiment3	homo sapiens	Male	20	student	Moderate	Yes	6	3.72	8	Biomedical Engineering
+sub-exp3s19	experiment3	homo sapiens	Female	24	Teacher	Moderate	Yes	3	3.6	n/a	Education
+sub-exp3s21	experiment3	homo sapiens	Female	23	student	Awake	Yes	3	3	24	engineering
+sub-exp3s22	experiment3	homo sapiens	Female	22	sales associate	Moderate	Yes	1	3.7	1	retail
+sub-exp3s23	experiment3	homo sapiens	Female	31	phd student	Awake	Yes	8	3.85	15	biomedical Eng
+sub-exp3s24	experiment3	homo sapiens	Female	21	student	Awake	Yes	4	3.218	24	BME
+sub-exp3s25	experiment3	homo sapiens	Female	20	Student	Awake	Yes	5	3.2	48	Biomedical Engineering
+sub-exp3s26	experiment3	homo sapiens	Female	23	Undergraduate	Awake	Yes	1	2.3	14	Pshycology
+sub-exp3s27	experiment3	homo sapiens	Female	39	post doctor	Very awake	Yes	4	2	2	BME
+sub-exp3s28	experiment3	homo sapiens	Female	20	Student	Moderate	Yes	2	3.1	36	Psychology
+sub-exp3s29	experiment3	homo sapiens	Female	21	student	Tired	Yes	5	3.95	1	student
+sub-exp3s30	experiment3	homo sapiens	Female	22	Student	Tired	Yes	3	3.5	22	FInance
+sub-exp3s31	experiment3	homo sapiens	Female	22	student	Awake	Yes	2	2.9	6	psychology
+sub-exp3s32	experiment3	homo sapiens	Female	24	student	Very awake	Yes	2	3.6	24	biology
+sub-exp4s01	experiment4	homo sapiens	Female	20	Student	Awake	Yes	8	3.1	24	BIochemistry
+sub-exp4s02	experiment4	homo sapiens	Female	18	student	Moderate	Yes	2	4	20	biochem
+sub-exp4s03	experiment4	homo sapiens	Male	32	Student	Awake	Yes	2	3.94	36	Biochemistry
+sub-exp4s04	experiment4	homo sapiens	Female	19	Student	Moderate	Yes	6	3	n/a	BME
+sub-exp4s05	experiment4	homo sapiens	Female	24	Intern	Moderate	Yes	n/a	3.78	3	Nanotechnology
+sub-exp4s06	experiment4	homo sapiens	Female	19	Student	Moderate	Yes	10	3.8	72	Mechanical Engineering
+sub-exp4s07	experiment4	homo sapiens	Female	20	Undergraduate Student	Awake	Yes	3	3.8	n/a	Environmental Engineering
+sub-exp4s08	experiment4	homo sapiens	Male	23	Student	Awake	Yes	2	3	24	Mechanical engineering
+sub-exp4s09	experiment4	homo sapiens	Male	21	Student	Awake	Yes	5	3.8	4	Mechanical Engineering
+sub-exp4s10	experiment4	homo sapiens	Male	21	Student	Awake	Yes	1	3.54	24	Biomedical Engineering
+sub-exp4s11	experiment4	homo sapiens	Female	21	Student	Awake	Yes	6	2.7	8	Electrical Engineering
+sub-exp4s12	experiment4	homo sapiens	Female	21	Student	Moderate	No	2	3.2	18	Biomedical Engineering
+sub-exp4s13	experiment4	homo sapiens	Female	19	student	Awake	Yes	3	3	48	communication sciences and disorders
+sub-exp4s14	experiment4	homo sapiens	Female	23	Student	Moderate	Yes	6	n/a	n/a	Chemistry
+sub-exp4s15	experiment4	homo sapiens	Female	18	Student	Tired	Yes	5	3.5	n/a	Neuroscience
+sub-exp4s16	experiment4	homo sapiens	Female	19	Student	Moderate	Yes	5	3.2	4	Biology
+sub-exp4s17	experiment4	homo sapiens	Male	24	Student	Very awake	Yes	2	3.2	5	EE
+sub-exp4s18	experiment4	homo sapiens	Male	21	Student	Moderate	Yes	4	3	72	Chemical Engineer
+sub-exp4s19	experiment4	homo sapiens	Male	25	student	Awake	Yes	5	2.38	24	Physics
+sub-exp4s20	experiment4	homo sapiens	Female	21	Student	Awake	Yes	4	3.3	n/a	Medicine
+sub-exp4s21	experiment4	homo sapiens	Male	27	Behaviral health associate	Awake	Yes	6	3.5	n/a	Psychiatry
+sub-exp4s22	experiment4	homo sapiens	Male	19	Student	Awake	Yes	4	2.5	5	Chemical Engineering
+sub-exp4s23	experiment4	homo sapiens	Male	30	Uber Driver	Very awake	Yes	4	2.78	n/a	Chemical Student
+sub-exp4s24	experiment4	homo sapiens	Male	30	Food Courier	Tired	Yes	n/a	n/a	23	Delivery
+sub-exp4s25	experiment4	homo sapiens	Male	29	student	Tired	Yes	3	3.1	1	Chemical Engineering
+sub-exp4s26	experiment4	homo sapiens	Female	23	student	Very awake	Yes	n/a	3	2.5	Chemical Engineer
+sub-exp4s27	experiment4	homo sapiens	Female	19	student	Moderate	Yes	2	3.5	72	psychology
+sub-exp4s28	experiment4	homo sapiens	Female	18	Student	Awake	Yes	10	4.1	n/a	Biology
+sub-exp4s29	experiment4	homo sapiens	Female	23	student	Very awake	Yes	3	3.2	2	Civil Engineering
+sub-exp4s30	experiment4	homo sapiens	Male	31	Student	Awake	Yes	2	3.24	9	Chemical Engineering
+sub-exp4s31	experiment4	homo sapiens	Male	38	production	Very awake	Yes	n/a	n/a	20	n/a
+sub-exp4s32	experiment4	homo sapiens	Female	28	Customer Service	Awake	Yes	5	3.56	0	n/a
+sub-exp4s33	experiment4	homo sapiens	Female	23	unemployed	Moderate	Yes	1	n/a	6	film
+sub-exp4s34	experiment4	homo sapiens	Female	26	student	Very awake	Yes	20	2.8	n/a	health informatics
+sub-exp4s35	experiment4	homo sapiens	Male	34	Logistics	Awake	Yes	n/a	n/a	n/a	n/a
+sub-exp4s36	experiment4	homo sapiens	Female	26	Paraprofessional	Awake	Yes	n/a	n/a	14	Speech Pathology/Business
+sub-exp4s37	experiment4	homo sapiens	Male	25	business owner	Moderate	Yes	1	n/a	n/a	n/a
+sub-exp4s38	experiment4	homo sapiens	Female	25	n/a	Awake	Yes	2	n/a	2	n/a
+sub-exp4s39	experiment4	homo sapiens	Female	26	Physical Therapy Aide	Tired	Yes	2	n/a	8	Health Care
+sub-exp4s40	experiment4	homo sapiens	Male	39	case manager	Moderate	Yes	2	n/a	n/a	Social work
+sub-exp4s41	experiment4	homo sapiens	Male	26	cook	Awake	Yes	0	n/a	0	cook
+sub-exp4s42	experiment4	homo sapiens	Male	40	Customer Service	Awake	Yes	6	n/a	72	n/a
+sub-exp4s43	experiment4	homo sapiens	Female	45	retire	Moderate	Yes	n/a	n/a	24	n/a
+sub-exp5s01	experiment5	homo sapiens	Female	19	n/a	Awake	Yes	2	3.8	18	Biomedical Engineering
+sub-exp5s02	experiment5	homo sapiens	Female	28	student	Awake	Yes	2	3.7	22	Chemistry
+sub-exp5s03	experiment5	homo sapiens	Female	21	Student	Awake	Yes	5	3.62	6	Biomedical Engineering
+sub-exp5s04	experiment5	homo sapiens	Male	22	student	Awake	Yes	5	3.4	5	chemical engineering
+sub-exp5s05	experiment5	homo sapiens	Female	19	student	Moderate	Yes	n/a	3.6	30	biomedical engineering
+sub-exp5s06	experiment5	homo sapiens	Male	20	Student	Moderate	Yes	0	3.88	2.5	Bachelors of Engineering
+sub-exp5s07	experiment5	homo sapiens	Male	22	Researcher	Awake	Yes	4	3.11	4.5	Nanoparticles
+sub-exp5s08	experiment5	homo sapiens	Female	19	student	Awake	Yes	3	4	20	Biochemistry
+sub-exp5s10	experiment5	homo sapiens	Female	18	student	Moderate	Yes	1	4	9	finances
+sub-exp5s11	experiment5	homo sapiens	Male	18	student	Tired	Yes	2	3.4	n/a	physics
+sub-exp5s12	experiment5	homo sapiens	Male	20	Student	Awake	Yes	3	3.42	48	Geology
+sub-exp5s13	experiment5	homo sapiens	Female	19	Student	Awake	Yes	4	2.8	6	Biomedical engineering
+sub-exp5s14	experiment5	homo sapiens	Female	25	student	Tired	Yes	7	3.7	9	premed
+sub-exp5s15	experiment5	homo sapiens	Female	19	student	Moderate	Yes	1	3.82	24	Social Psychology & Asian Diaspora Studies
+sub-exp5s16	experiment5	homo sapiens	Female	21	Student	Awake	Yes	4	3.3	48	BME
+sub-exp5s17	experiment5	homo sapiens	Male	22	Student	Awake	Yes	3	3	72	Psychology/EE
+sub-exp5s18	experiment5	homo sapiens	Male	29	Student	Very awake	Yes	6	3.1	8	Electrical Engineering
+sub-exp5s19	experiment5	homo sapiens	Male	20	n/a	Awake	Yes	5	3.7	24	Electrical Engineering
+sub-exp5s20	experiment5	homo sapiens	Female	32	n/a	Moderate	Yes	4	3.8	48	Biology
+sub-exp5s21	experiment5	homo sapiens	Female	19	student	Very tired	Yes	2.5	2.4	24	architechture
+sub-exp5s22	experiment5	homo sapiens	Male	21	student	Awake	Yes	3	3.2	72	psychology
+sub-exp5s23	experiment5	homo sapiens	Female	18	student	Tired	Yes	3	3.4	6	Undeclared
+sub-exp5s24	experiment5	homo sapiens	Female	18	student	Moderate	Yes	5	n/a	8	biology
+sub-exp5s25	experiment5	homo sapiens	Female	19	student	Tired	Yes	2	3.87	10	electrical engineering
+sub-exp5s26	experiment5	homo sapiens	Female	22	student	Awake	Yes	2	2.7	5	chemical engineering
+sub-exp5s27	experiment5	homo sapiens	Male	19	Student	Awake	Yes	2	3.2	n/a	Biology
+sub-exp5s28	experiment5	homo sapiens	Male	23	Student	Moderate	Yes	4	3.33	60	Chemical Engineering
+sub-exp5s29	experiment5	homo sapiens	Male	19	Student	Moderate	Yes	3	3.1	8	Forensic Psychology
+sub-exp5s30	experiment5	homo sapiens	Male	21	Student	Moderate	Yes	6	3.956	3	Mechanical Engineering
+sub-exp5s31	experiment5	homo sapiens	Female	20	student	Tired	Yes	0	3.97	350	economics
+sub-exp5s32	experiment5	homo sapiens	Female	31	receptionist	Awake	Yes	0	n/a	0	n\a
+sub-exp5s33	experiment5	homo sapiens	Male	38	psychotherapist	Tired	Yes	n/a	n/a	n/a	social work
+sub-exp5s34	experiment5	homo sapiens	Male	26	n/a	Awake	Yes	2	n/a	24	n/a
+sub-exp5s35	experiment5	homo sapiens	Male	27	Research Analyst	Awake	Yes	0	n/a	n/a	Real Estate
+sub-exp5s36	experiment5	homo sapiens	Female	32	Photographer	Awake	Yes	n/a	n/a	48	Freelance
+sub-exp5s37	experiment5	homo sapiens	Female	29	Operations Manager	Very awake	Yes	n/a	n/a	5	Manufacturing
+sub-exp5s38	experiment5	homo sapiens	Male	46	unemployee	Awake	Yes	2	n/a	0	Health Educator
+sub-exp5s39	experiment5	homo sapiens	Male	31	Student & Bike Messenger	Moderate	Yes	2	n/a	6	Undergrad/Busines Mgmt
+sub-exp5s40	experiment5	homo sapiens	Female	30	National Coordinator	Awake	Yes	n/a	n/a	72	Real Estate/Insurance
+sub-exp5s41	experiment5	homo sapiens	Female	32	social worker	Moderate	Yes	n/a	n/a	96	social services
+sub-exp5s42	experiment5	homo sapiens	Male	32	Vet Tech	Awake	Yes	n/a	n/a	9	n/a
+sub-exp5s43	experiment5	homo sapiens	Female	29	hairstylist	Awake	No	7	4	5	n/a
+sub-exp5s44	experiment5	homo sapiens	Male	39	Actor	Awake	Yes	n/a	n/a	16	n/a
+sub-exp5s45	experiment5	homo sapiens	Male	33	cook	Awake	Yes	n/a	n/a	n/a	n/a
+sub-exp5s47	experiment5	homo sapiens	Female	47	Data Processor	Awake	Yes	0	n/a	24	n/a
+sub-exp5s48	experiment5	homo sapiens	Female	24	receptionist	Moderate	Yes	1	3.8	0	medical billing and coding
+sub-exp5s49	experiment5	homo sapiens	Male	27	Worker	Very awake	Yes	n/a	n/a	n/a	n/a

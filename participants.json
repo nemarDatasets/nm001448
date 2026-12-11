@@ -1,0 +1,56 @@
+{
+  "participant_id": {
+    "Description": "unique identifier for the participant"
+  },
+  "species": {
+    "Description": "species of the participant"
+  },
+  "Sex": {
+    "Description": "sex of the participant as reported by the participant",
+    "Levels": {
+      "Male": "male",
+      "Female": "female"
+    }
+  },
+  "Age": {
+    "Description": "age of the participant",
+    "Units": "years"
+  },
+  "Occupation": {
+    "Description": "occupation of the participant, as entered"
+  },
+  "Tired": {
+    "Description": "answer to \"How tired would you say you are right now?\" at the start of the session",
+    "Levels": {
+      "Awake": "awake",
+      "Moderate": "moderate",
+      "Tired": "tired",
+      "Very awake": "very awake",
+      "Very tired": "very tired"
+    }
+  },
+  "Hearing": {
+    "Description": "answer to \"Would you consider yourself normal hearing?\"",
+    "Levels": {
+      "Yes": "normal hearing",
+      "No": "not normal hearing"
+    }
+  },
+  "Study_time": {
+    "Description": "answer to \"How many hours a day on average do you study?\"; n/a if the entry was not a plain number (e.g. 3-4 or 5 hours)",
+    "Units": "hours per day"
+  },
+  "GPA": {
+    "Description": "answer to \"What is your current GPA?\"; 3.65/4.0 is given as 3.65, a value on a 0-100 scale is divided by 25; n/a if the entry was not a number or 0"
+  },
+  "Caffeine": {
+    "Description": "answer to \"How many hours since you last consumed caffeine?\"; a lower bound (e.g. 24+) is given as the number; Inf: does not consume caffeine (entered as a very large number or \"Don't drink\"); n/a if the entry was not a number of hours",
+    "Units": "hours"
+  },
+  "Occupation_field": {
+    "Description": "field of occupation of the participant, as entered"
+  },
+  "experiment": {
+    "Description": "Originating BBBD experiment cohort (experiment1 through experiment5)"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "Name": "The Brain, Body, and Behavior Dataset (BBBD): Raw BioSemi EEG Recordings during Educational Videos",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Madsen, Jens",
+    "Kuppa, Nikhil",
+    "Parra, Lucas"
+  ],
+  "HowToAcknowledge": "Please cite Madsen, J., Kuppa, N., & Parra, L. C. (2025, The Brain, Body, and Behavior Dataset [BBBD], https://doi.org/10.1101/2025.04.29.651259), Madsen, J., & Parra, L. C. (2021, PNAS, https://doi.org/10.1073/pnas.2016980118), and the Zenodo dataset release (https://doi.org/10.5281/zenodo.24024314).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1101/2025.04.29.651259",
+    "https://doi.org/10.1073/pnas.2016980118",
+    "https://zenodo.org/records/24024314"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.24024314",
+      "URL": "https://zenodo.org/records/24024314",
+      "Version": "1.2"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The City University of New York (CUNY) University Integrated Institutional Review Board",
+    "The experimental protocol was approved by the Institutional Review Boards of the City University of New York."
+  ]
+}

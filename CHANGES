@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Curated BIDS 1.9.0 raw BioSemi EEG release from Zenodo 10.5281/zenodo.24024314 (experiment1.zip..experiment5.zip) with disjoint per-experiment participant labels (sub-exp1s*..sub-exp5s*), scrubbed 256-byte BDF headers, reconciled channel/event/coordinate sidecars, and regular-Git NeuralReport QC.
