@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001448-blue)](https://doi.org/10.82901/nemar.nm001448)
+
 # The Brain, Body, and Behavior Dataset (BBBD): Raw BioSemi EEG Recordings during Educational Videos
 
 ## Overview
